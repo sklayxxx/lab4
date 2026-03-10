@@ -1,0 +1,42 @@
+body {
+    color: #444;
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.title {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 
+        2px 2px 0 #444,
+        1px 1px 0 white;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    text-decoration: underline;
+    white-space: nowrap;
+    font-size: 18px;
+    font-style: italic;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.paragraph {
+    text-indent: 48px;
+    text-align: justify;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.paragraph::first-letter {
+    font-size: 20px;
+    font-weight: bold;
+}

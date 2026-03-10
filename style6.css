@@ -1,0 +1,44 @@
+.link1 {
+    color: cyan;
+}
+.link1:hover {
+    color: hotpink;
+}
+
+.link2 {
+    color: cyan;
+}
+.link2:active {
+    color: lime;
+}
+
+.link3 {
+    color: cyan;
+}
+.link3:visited {
+    color: orange;
+}
+
+.pseudolink1 {
+    color: black;
+}
+.pseudolink1:hover {
+    color: gray;
+}
+
+.link11 {
+    color: cyan;
+}
+.block {
+    margin: 20px;
+}
+.row {
+    display: flex;
+    gap: 50px;
+    margin: 20px 0;
+}
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}

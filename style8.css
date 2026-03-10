@@ -1,0 +1,7 @@
+.yandex::first-letter {
+    color: red;
+    font-size: larger;
+}
+.text::first-line {
+    color: blue;
+}

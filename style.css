@@ -1,0 +1,77 @@
+
+
+.tablica {
+    color: #08a537;
+}
+
+#Di {
+    color: rgb(235, 153, 30);
+}
+
+#Br {
+    color: rgb(26, 80, 10);
+}
+
+#Bl {
+    color: rgb(247, 89, 15);
+}
+
+#Os {
+    color: rgb(235, 30, 225);
+}
+
+#Lo {
+    color: rgb(30, 85, 235);
+}
+
+#Ni {
+    color: rgb(235, 30, 126);
+}
+
+#Fa {
+    color: rgb(235, 30, 109);
+}
+
+#Ib {
+    color: rgb(9, 78, 99);
+}
+
+#Ty {
+    color: rgb(30, 170, 235);
+}
+
+#Na {
+    color: rgb(211, 119, 119);
+}
+
+.arial-black {
+    font-family: 'Arial Black', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.courier-italic {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 24px;
+    font-style: italic;
+    text-align: justify;
+    text-indent: 30px;
+}
+
+.verdana-bold {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.georgia-em {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.5em;
+    text-align: center;
+}
+
+.comic-italic {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    font-size: 1.3em;
+    font-style: italic;
+}

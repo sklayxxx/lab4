@@ -1,0 +1,16 @@
+a[href^="http://"]:not([href*="my-site.ru"]),
+a[href^="https://"]:not([href*="my-site.ru"]) {
+    color: hotpink;
+}
+
+a[href*="my-site.ru"],
+a[href^="/"] {
+    color: blue;
+}
+
+a {
+    display: block;
+    margin: 10px;
+    font-size: 20px;
+    text-decoration: none;
+}

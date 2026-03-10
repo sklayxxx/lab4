@@ -1,0 +1,18 @@
+a {
+    color: rgb(0, 81, 255);
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+a:nth-of-type(3) {
+    color: purple;
+}   
+
+a[href="data.zip"]::after,
+a[href="program.exe"]::after {
+    content: " ↓";
+    font-size: 20px;
+    color: rgb(0, 81, 255);
+}
